@@ -1,0 +1,53 @@
+Topology A
+0x09ac	Ledvance Plug Z3	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x5db6	Aqara Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xe694	Smart Socket		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x772c 	Aqara Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x61af	Aqara Vibration		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xe011	Aqara Mini Switch	key 2fd6b1b929e883d274478f3a2bf8d4ef
+0x9989	Aqara Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x7150	Sonoff Temperature	key 2fd6b1b929e883d274478f3a2bf8d4ef	(prev 0xd8ee)
+0x265e 	Sonoff Temperature	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xb815	Sonoff Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x4e52	Sonoff Motion 		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x3181	Sonoff Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x0a79	Sonoff Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x82eb	Ledvance Smart+ Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x6e5f 	Smart Power Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xc8f0	Smart Power Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xebe5	Moes Bulb		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x054f	Ledvance RGBW Bulb	key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xe5c4 	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x482d	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0xa209	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
+0x2cae	Philips Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef
+
+
+Topology B
+0x6a5e	Sonoff Temperature	key 60ca4507229ff82271c615339e526146	
+0x4615	Sonoff Temperature	key 60ca4507229ff82271c615339e526146	
+0x946e	Sonoff Door		key 60ca4507229ff82271c615339e526146	
+0x7b10	Sonoff Door		key 60ca4507229ff82271c615339e526146	
+0xd0bb	Sonoff Motion		key 60ca4507229ff82271c615339e526146	
+0x045b	Sonoff Motion		key 60ca4507229ff82271c615339e526146	
+0x27d7	Aqara Motion		key 60ca4507229ff82271c615339e526146	
+0x907b	Aqara Door		key 60ca4507229ff82271c615339e526146	
+0xe01d	Aqara Door		key 60ca4507229ff82271c615339e526146	
+0x187a	Aqara Vibration		key 60ca4507229ff82271c615339e526146	(prev 0xc02a)
+0xc31c	Aqara Mini Switch	key 60ca4507229ff82271c615339e526146	
+0xe1a6	Smart Socket		key 60ca4507229ff82271c615339e526146	
+0x3d95	Power Plug		key 60ca4507229ff82271c615339e526146	
+0xa706	Power Plug		key 60ca4507229ff82271c615339e526146	
+0x4e11	Ledvance Z3 Plug	key 60ca4507229ff82271c615339e526146	
+0x0112	Ledvance Smart+ Plug	key 60ca4507229ff82271c615339e526146	
+0xec7f	Ledvance Bulb		key 60ca4507229ff82271c615339e526146	
+0x1e15	Moes Bulb		key 60ca4507229ff82271c615339e526146	
+0x1cd8	Philips Lamp		key 60ca4507229ff82271c615339e526146	
+0x5bb9	Philips Lamp		key 60ca4507229ff82271c615339e526146	
+0x711c	Philips Lamp		key 60ca4507229ff82271c615339e526146	
+0x059b	Philips Motion		key 60ca4507229ff82271c615339e526146	(prev 0x48f1)
+
+------------------------------------------------
+192.168.8.116	HomeAssistant
+192.168.8.196	Pixel 5
+192.168.8.249	Dell XPS 15

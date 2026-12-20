@@ -2,11 +2,11 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-ZIOTP2025 is a publicly available dataset of Zigbee network traffic collected over multiple days in realistic smart home environments. This dataset is designed to support research in Zigbee traffic analysis, IoT forensics, device classification, identification, and event detection.
+ZIOTP2026 is a publicly available dataset of Zigbee network traffic collected over multiple days in realistic smart home environments. This dataset is designed to support research in Zigbee traffic analysis, IoT forensics, device classification, identification, and event detection.
 
 ## Overview
 
-Although Zigbee has become widely adopted alongside other wireless personal area network (WPAN) technologies such as Wi-Fi and Bluetooth Low Energy (BLE), the availability of publicly accessible Zigbee traffic datasets remains extremely limited.  ZIOTP2025 addresses this gap by providing a comprehensive dataset that: 
+Although Zigbee has become widely adopted alongside other wireless personal area network (WPAN) technologies such as Wi-Fi and Bluetooth Low Energy (BLE), the availability of publicly accessible Zigbee traffic datasets remains extremely limited.  ZIOTP2026 addresses this gap by providing a comprehensive dataset that: 
 
 - Captures device interactions under **active usage conditions** reflecting natural human activity patterns
 - Includes traffic from **21 off-the-shelf Zigbee devices** covering **15 distinct device models** from **7 manufacturers**
@@ -45,7 +45,7 @@ The dataset includes traffic from commercial Zigbee IoT devices:
 ## Repository Structure
 
 ```
-ZIOTP2025/
+ZIOTP2026/
 ├── 1_Ground-truth-generation. py    # Script for ground truth extraction
 ├── Data/
 │   ├── Device_Name.txt             # Device name and address mappings
@@ -203,10 +203,10 @@ human_commands = df[df['Human Command'] == 1]
 If you use this dataset in your research, please cite:
 
 ```bibtex
-@dataset{ziotp2025,
-  title={ZIOTP2025: A Dataset for Zigbee Traffic Classification},
+@dataset{ZIOTP2026,
+  title={ZIOTP2026: A Dataset for Zigbee Traffic Classification},
   year={2025},
-  note={Available at: https://github.com/antonio-boiano/ZIOTP2025}
+  note={Available at: https://github.com/antonio-boiano/ZIOTP2026}
 }
 ```
 

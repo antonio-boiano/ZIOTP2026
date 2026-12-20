@@ -1,53 +1,107 @@
-Topology A
-0x09ac	Ledvance Plug Z3	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x5db6	Aqara Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xe694	Smart Socket		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x772c 	Aqara Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x61af	Aqara Vibration		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xe011	Aqara Mini Switch	key 2fd6b1b929e883d274478f3a2bf8d4ef
-0x9989	Aqara Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x7150	Sonoff Temperature	key 2fd6b1b929e883d274478f3a2bf8d4ef	(prev 0xd8ee)
-0x265e 	Sonoff Temperature	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xb815	Sonoff Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x4e52	Sonoff Motion 		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x3181	Sonoff Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x0a79	Sonoff Door		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x82eb	Ledvance Smart+ Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x6e5f 	Smart Power Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xc8f0	Smart Power Plug	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xebe5	Moes Bulb		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x054f	Ledvance RGBW Bulb	key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xe5c4 	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x482d	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0xa209	Philips Lamp		key 2fd6b1b929e883d274478f3a2bf8d4ef	
-0x2cae	Philips Motion		key 2fd6b1b929e883d274478f3a2bf8d4ef
+ZIOTP2026 - device addresses
 
+Short (16-bit) address of every device, with the device name and type used in the ground-truth files and the IEEE
+(64-bit) address. The same physical unit has the same name in every topology; a unit that rejoined the network
+appears with more than one short address. Addresses not listed are labelled Unknown. The network key of each
+topology decrypts its traffic in Wireshark (Preferences > Protocols > ZigBee > Pre-configured Keys).
 
-Topology B
-0x6a5e	Sonoff Temperature	key 60ca4507229ff82271c615339e526146	
-0x4615	Sonoff Temperature	key 60ca4507229ff82271c615339e526146	
-0x946e	Sonoff Door		key 60ca4507229ff82271c615339e526146	
-0x7b10	Sonoff Door		key 60ca4507229ff82271c615339e526146	
-0xd0bb	Sonoff Motion		key 60ca4507229ff82271c615339e526146	
-0x045b	Sonoff Motion		key 60ca4507229ff82271c615339e526146	
-0x27d7	Aqara Motion		key 60ca4507229ff82271c615339e526146	
-0x907b	Aqara Door		key 60ca4507229ff82271c615339e526146	
-0xe01d	Aqara Door		key 60ca4507229ff82271c615339e526146	
-0x187a	Aqara Vibration		key 60ca4507229ff82271c615339e526146	(prev 0xc02a)
-0xc31c	Aqara Mini Switch	key 60ca4507229ff82271c615339e526146	
-0xe1a6	Smart Socket		key 60ca4507229ff82271c615339e526146	
-0x3d95	Power Plug		key 60ca4507229ff82271c615339e526146	
-0xa706	Power Plug		key 60ca4507229ff82271c615339e526146	
-0x4e11	Ledvance Z3 Plug	key 60ca4507229ff82271c615339e526146	
-0x0112	Ledvance Smart+ Plug	key 60ca4507229ff82271c615339e526146	
-0xec7f	Ledvance Bulb		key 60ca4507229ff82271c615339e526146	
-0x1e15	Moes Bulb		key 60ca4507229ff82271c615339e526146	
-0x1cd8	Philips Lamp		key 60ca4507229ff82271c615339e526146	
-0x5bb9	Philips Lamp		key 60ca4507229ff82271c615339e526146	
-0x711c	Philips Lamp		key 60ca4507229ff82271c615339e526146	
-0x059b	Philips Motion		key 60ca4507229ff82271c615339e526146	(prev 0x48f1)
+Topology A (first home)    network key 2fd6b1b929e883d274478f3a2bf8d4ef
+------------------------------------------------------------------------------------------------
+Short   Device name             Type         IEEE address
+------------------------------------------------------------------------------------------------
+0x0000  Coordinator             Coordinator  e0:79:8d:ff:fe:71:86:77
+0x265e  Sonoff Temperature      Temperature  00:12:4b:00:29:0e:fb:6b
+0x4e52  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0xb815  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0x3181  Sonoff Door 1           Door         00:12:4b:00:2a:59:b1:bb
+0x0a79  Sonoff Door 2           Door         00:12:4b:00:2a:59:b3:f8
+0x9989  Aqara Motion            Motion       54:ef:44:10:00:82:12:7f
+0x5db6  Aqara Door 1            Door         
+0x772c  Aqara Door 2            Door         
+0x61af  Aqara Vibration         Vibration    00:15:8d:00:09:e1:93:30
+0xe011  Aqara Button            Button       00:15:8d:00:09:76:41:64
+0xe694  Smart Socket            Socket       a4:c1:38:36:0e:35:e3:d8
+0xc8f0  Power Plug 1            Socket       a4:c1:38:78:be:00:91:5c
+0x6e5f  Power Plug 2            Socket       a4:c1:38:7e:23:37:36:e4
+0x4a30  Power Plug 2            Socket       a4:c1:38:7e:23:37:36:e4
+0x09ac  Ledvance Z3 Plug        Socket       f0:d1:b8:00:00:14:f9:11
+0x82eb  Ledvance Smart+ Plug    Socket       7c:b0:3e:aa:0a:08:56:75
+0x054f  Ledvance Bulb           Bulb         f0:d1:b8:00:00:19:18:99
+0xebe5  Moes Bulb               Bulb         a4:c1:38:86:85:3b:80:7a
+0xa209  Philips Lamp 1          Bulb         00:17:88:01:06:e3:0a:cb
+0x482d  Philips Lamp 2          Bulb         00:17:88:01:06:e3:0a:f3
+0xe5c4  Philips Lamp 3          Bulb         00:17:88:01:08:29:fa:29
+0x2cae  Philips Motion          Motion       00:17:88:01:08:68:18:1e
+0xfffa-0xffff  Broadcast
 
-------------------------------------------------
-192.168.8.116	HomeAssistant
-192.168.8.196	Pixel 5
-192.168.8.249	Dell XPS 15
+Topology B (first home)    network key 60ca4507229ff82271c615339e526146
+------------------------------------------------------------------------------------------------
+Short   Device name             Type         IEEE address
+------------------------------------------------------------------------------------------------
+0x0000  Coordinator             Coordinator  e0:79:8d:ff:fe:71:86:77
+0x4615  Sonoff Temperature      Temperature  00:12:4b:00:29:0e:fb:6b
+0x6a5e  Sonoff Temperature 2    Temperature  00:12:4b:00:29:0f:f9:e0
+0xa462  Sonoff Temperature 2    Temperature  00:12:4b:00:29:0f:f9:e0
+0xd0bb  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0x045b  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0x1f29  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0x946e  Sonoff Door 1           Door         00:12:4b:00:2a:59:b1:bb
+0x7b10  Sonoff Door 2           Door         00:12:4b:00:2a:59:b3:f8
+0x27d7  Aqara Motion            Motion       54:ef:44:10:00:82:12:7f
+0x907b  Aqara Door 1            Door         
+0xe01d  Aqara Door 2            Door         
+0x187a  Aqara Vibration         Vibration    00:15:8d:00:09:e1:93:30
+0xc31c  Aqara Button            Button       00:15:8d:00:09:76:41:64
+0xe1a6  Smart Socket            Socket       a4:c1:38:36:0e:35:e3:d8
+0x3d95  Power Plug 1            Socket       a4:c1:38:78:be:00:91:5c
+0xa706  Power Plug 2            Socket       a4:c1:38:7e:23:37:36:e4
+0xb1bf  Power Plug 2            Socket       a4:c1:38:7e:23:37:36:e4
+0x4e11  Ledvance Z3 Plug        Socket       f0:d1:b8:00:00:14:f9:11
+0x0112  Ledvance Smart+ Plug    Socket       7c:b0:3e:aa:0a:08:56:75
+0xec7f  Ledvance Bulb           Bulb         f0:d1:b8:00:00:19:18:99
+0x1e15  Moes Bulb               Bulb         a4:c1:38:86:85:3b:80:7a
+0x1cd8  Philips Lamp 1          Bulb         00:17:88:01:06:e3:0a:cb
+0x5bb9  Philips Lamp 2          Bulb         00:17:88:01:06:e3:0a:f3
+0x711c  Philips Lamp 3          Bulb         00:17:88:01:08:29:fa:29
+0x059b  Philips Motion          Motion       00:17:88:01:08:68:18:1e
+0x48f1  Philips Motion          Motion       00:17:88:01:08:68:18:1e
+0xfffa-0xffff  Broadcast
+
+Topology C (second home)    network key 24c08d5b049c80c196fee9b8723cf5fa
+------------------------------------------------------------------------------------------------
+Short   Device name             Type         IEEE address
+------------------------------------------------------------------------------------------------
+0x0000  Coordinator             Coordinator  00:12:4b:00:1c:dd:05:d1
+0x583f  Sonoff Temperature      Temperature  00:12:4b:00:29:0e:fb:6b
+0x2295  Sonoff Temperature 2    Temperature  00:12:4b:00:29:0f:f9:e0
+0xeb04  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0x1a20  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0x2a9e  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0x75f2  Sonoff Motion 1         Motion       00:12:4b:00:24:53:66:9e
+0xc87e  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0x9b5b  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0x950d  Sonoff Motion 2         Motion       00:12:4b:00:24:53:37:b5
+0xb1ca  Sonoff Door 1           Door         00:12:4b:00:2a:59:b1:bb
+0x5442  Sonoff Door 2           Door         00:12:4b:00:2a:59:b3:f8
+0xa5e8  Aqara Motion            Motion       54:ef:44:10:00:82:12:7f
+0xeac8  Aqara Door 3            Door         00:15:8d:00:08:c9:c7:5a
+0x5286  Aqara Vibration         Vibration    00:15:8d:00:09:e1:93:30
+0xe645  Aqara Vibration         Vibration    00:15:8d:00:09:e1:93:30
+0x62ef  Aqara Button            Button       00:15:8d:00:09:76:41:64
+0x719a  Aqara Button            Button       00:15:8d:00:09:76:41:64
+0x672f  Smart Socket            Socket       a4:c1:38:36:0e:35:e3:d8
+0x2f57  Smart Socket            Socket       a4:c1:38:36:0e:35:e3:d8
+0xe316  Power Plug 1            Socket       a4:c1:38:78:be:00:91:5c
+0x2d02  Ledvance Bulb           Bulb         f0:d1:b8:00:00:19:18:99
+0xc584  Philips Lamp 1          Bulb         00:17:88:01:06:e3:0a:cb
+0x3b0d  Philips Lamp 2          Bulb         00:17:88:01:06:e3:0a:f3
+0x1592  Philips Lamp 3          Bulb         00:17:88:01:08:29:fa:29
+0x129f  Philips Lamp 3          Bulb         00:17:88:01:08:29:fa:29
+0x3e98  Generic Motion          Motion       00:12:4b:00:29:28:02:6b
+0xfffa-0xffff  Broadcast
+
+IP traffic (Data/Extra/IP-Traffic, first home)
+------------------------------------------------------------------------------------------------
+192.168.8.116   Home Assistant (Raspberry Pi 4)
+192.168.8.196   Pixel 5 (Android, Home Assistant app)
+192.168.8.249   Dell XPS 15 (web interface, capture host)

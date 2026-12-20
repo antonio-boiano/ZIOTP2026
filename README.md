@@ -1,4 +1,4 @@
-# ZIOTP2025:  A Dataset for Zigbee Traffic Classification
+# ZIOTP2026:  A Dataset for Zigbee Traffic Classification
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
